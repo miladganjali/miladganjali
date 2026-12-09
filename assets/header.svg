@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Milad Ganjali: full-stack developer building tools for AI coding agents">
-  <title>Milad Ganjali</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Milad GanjAli: full-stack developer building tools for AI coding agents">
+  <title>Milad GanjAli</title>
   <style>
     .name { font: 800 64px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: -1px; }
     .hi   { font: 600 22px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #a5b4fc; letter-spacing: 3px; }
@@ -55,7 +55,7 @@
     </g>
 
     <text x="80" y="100" class="hi">HI THERE, I'M</text>
-    <text x="77" y="165" class="name" fill="url(#ink)">Milad Ganjali</text>
+    <text x="77" y="165" class="name" fill="url(#ink)">Milad GanjAli</text>
     <text x="46" y="215" class="prompt">&gt;</text>
     
   <clipPath id="clip0"><rect x="80" y="189" height="36" width="0">

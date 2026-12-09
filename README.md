@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Milad Ganjali: full-stack developer building tools for AI coding agents" width="100%">
+  <img src="assets/header.svg" alt="Milad GanjAli: full-stack developer building tools for AI coding agents" width="100%">
 </p>
 
 <p align="center">
