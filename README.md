@@ -9,7 +9,7 @@
 
 ## 👋 About me
 
-I'm a full-stack developer. I've been building for the web since 2018, and these days I build tools for AI coding agents.
+I'm a full-stack developer, writing software since 2008. These days I build tools for AI coding agents.
 
 - 🔭 Right now: **[PromptScope](https://github.com/miladganjali/PromptScope)**, which shows exactly what an AI coding agent sends to the model.
 - 🏗️ Before that: back ends with micro-services for trading and wallet systems, e-commerce stores with custom shipping and payments, CRMs and booking systems, for teams in Iran and the UK.
