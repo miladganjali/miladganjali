@@ -41,12 +41,19 @@ jobs:
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
 
+      # Plain git, so the branch uses this repository's hash format (it is SHA-256, which
+      # ready-made publishing actions don't handle). The branch holds only the latest images.
       - name: Publish to the output branch
-        uses: crazy-max/ghaction-github-pages@v5
-        with:
-          target_branch: output
-          build_dir: dist
-          commit_message: Update profile images
-          jekyll: false
         env:
-          GITHUB_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          format=$(git rev-parse --show-object-format)
+          out=$(mktemp -d)
+          cp -r dist/. "$out"
+          cd "$out"
+          git init -q -b output --object-format="$format"
+          git add -A
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -q -m "Update profile images"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
